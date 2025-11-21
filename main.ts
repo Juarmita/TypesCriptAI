@@ -1,4 +1,4 @@
-import {checkHealth} from './src/shared/health.';
+import {checkHealth} from './src/shared/health';
 
 const health = checkHealth();
 console.log(`Health Status: ${health.status}, Timestamp: ${health.timestamp}`);
